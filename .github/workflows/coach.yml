@@ -1,0 +1,41 @@
+name: Hevy <-> Garmin agents
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch: {}
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  agents:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install
+        run: pip install ".[cloud]"
+      # 1. Sessions logged on the watch -> Hevy
+      - name: Garmin -> Hevy
+        working-directory: agents
+        run: python garmin_to_hevy.py
+        continue-on-error: true
+      # 2. Sessions logged in Hevy -> Garmin (merged into the watch activity: sets, reps, weights)
+      - name: Hevy -> Garmin
+        run: hevy2garmin sync
+        continue-on-error: true
+      # 3. Progress -> Hevy routines
+      - name: Progression
+        working-directory: agents
+        run: python progression.py
+        continue-on-error: true
+      # 4. Hevy routines -> workouts on the watch (only changed routines are re-sent)
+      - name: Routines -> watch
+        run: hevy2garmin sync-routines

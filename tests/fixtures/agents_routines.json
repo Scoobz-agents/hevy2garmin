@@ -1,0 +1,967 @@
+[
+ {
+  "id": "0e84ca5d-3ae2-4ff7-a4d3-7458165b8e80",
+  "title": "Legs - Jambes, abdos, épaules",
+  "updated_at": "2026-12-14T07:56:56.090Z",
+  "exercises": [
+   {
+    "title": "Squat (Smith Machine)",
+    "exercise_template_id": "DDCC3821",
+    "superset_id": null,
+    "notes": null,
+    "rest_seconds": 150,
+    "sets": [
+     {
+      "index": 0,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 6,
+       "end": 10
+      }
+     },
+     {
+      "index": 1,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 6,
+       "end": 10
+      }
+     },
+     {
+      "index": 2,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 6,
+       "end": 10
+      }
+     }
+    ],
+    "index": 0
+   },
+   {
+    "title": "Romanian Deadlift (Dumbbell)",
+    "exercise_template_id": "72CFFAD5",
+    "superset_id": null,
+    "notes": null,
+    "rest_seconds": 120,
+    "sets": [
+     {
+      "index": 0,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 8,
+       "end": 12
+      }
+     },
+     {
+      "index": 1,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 8,
+       "end": 12
+      }
+     },
+     {
+      "index": 2,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 8,
+       "end": 12
+      }
+     }
+    ],
+    "index": 1
+   },
+   {
+    "title": "Leg Press (Machine)",
+    "exercise_template_id": "C7973E0E",
+    "superset_id": null,
+    "notes": null,
+    "rest_seconds": 120,
+    "sets": [
+     {
+      "index": 0,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 10,
+       "end": 15
+      }
+     },
+     {
+      "index": 1,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 10,
+       "end": 15
+      }
+     },
+     {
+      "index": 2,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 10,
+       "end": 15
+      }
+     }
+    ],
+    "index": 2
+   },
+   {
+    "title": "Seated Leg Curl (Machine)",
+    "exercise_template_id": "11A123F3",
+    "superset_id": null,
+    "notes": null,
+    "rest_seconds": 90,
+    "sets": [
+     {
+      "index": 0,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 10,
+       "end": 15
+      }
+     },
+     {
+      "index": 1,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 10,
+       "end": 15
+      }
+     },
+     {
+      "index": 2,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 10,
+       "end": 15
+      }
+     }
+    ],
+    "index": 3
+   },
+   {
+    "title": "Standing Calf Raise (Machine)",
+    "exercise_template_id": "E05C2C38",
+    "superset_id": null,
+    "notes": null,
+    "rest_seconds": 60,
+    "sets": [
+     {
+      "index": 0,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 10,
+       "end": 15
+      }
+     },
+     {
+      "index": 1,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 10,
+       "end": 15
+      }
+     },
+     {
+      "index": 2,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 10,
+       "end": 15
+      }
+     },
+     {
+      "index": 3,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 10,
+       "end": 15
+      }
+     }
+    ],
+    "index": 4
+   },
+   {
+    "title": "Lateral Raise (Cable)",
+    "exercise_template_id": "BE289E45",
+    "superset_id": null,
+    "notes": null,
+    "rest_seconds": 60,
+    "sets": [
+     {
+      "index": 0,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 12,
+       "end": 20
+      }
+     },
+     {
+      "index": 1,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 12,
+       "end": 20
+      }
+     },
+     {
+      "index": 2,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 12,
+       "end": 20
+      }
+     }
+    ],
+    "index": 5
+   },
+   {
+    "title": "Crunch (Machine)",
+    "exercise_template_id": "EB43ADD4",
+    "superset_id": null,
+    "notes": null,
+    "rest_seconds": 60,
+    "sets": [
+     {
+      "index": 0,
+      "type": "normal",
+      "weight_kg": 30,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 10,
+       "end": 15
+      }
+     },
+     {
+      "index": 1,
+      "type": "normal",
+      "weight_kg": 30,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 10,
+       "end": 15
+      }
+     },
+     {
+      "index": 2,
+      "type": "normal",
+      "weight_kg": 30,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 10,
+       "end": 15
+      }
+     }
+    ],
+    "index": 6
+   },
+   {
+    "title": "Hanging Leg Raise",
+    "exercise_template_id": "F8356514",
+    "superset_id": null,
+    "notes": null,
+    "rest_seconds": 60,
+    "sets": [
+     {
+      "index": 0,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 8,
+       "end": 15
+      }
+     },
+     {
+      "index": 1,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 8,
+       "end": 15
+      }
+     },
+     {
+      "index": 2,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 8,
+       "end": 15
+      }
+     }
+    ],
+    "index": 7
+   }
+  ]
+ },
+ {
+  "id": "ba75ce63-7187-46fe-a4ec-3b7de3c6779f",
+  "title": "Push - Pecs, épaules, triceps",
+  "updated_at": "2026-12-14T07:56:49.051Z",
+  "exercises": [
+   {
+    "title": "Incline Bench Press (Smith Machine)",
+    "exercise_template_id": "3A6FA3D1",
+    "superset_id": null,
+    "notes": null,
+    "rest_seconds": 120,
+    "sets": [
+     {
+      "index": 0,
+      "type": "normal",
+      "weight_kg": 55,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 6,
+       "end": 10
+      }
+     },
+     {
+      "index": 1,
+      "type": "normal",
+      "weight_kg": 55,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 6,
+       "end": 10
+      }
+     },
+     {
+      "index": 2,
+      "type": "normal",
+      "weight_kg": 55,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 6,
+       "end": 10
+      }
+     },
+     {
+      "index": 3,
+      "type": "normal",
+      "weight_kg": 55,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 6,
+       "end": 10
+      }
+     }
+    ],
+    "index": 0
+   },
+   {
+    "title": "Overhead Press (Smith Machine)",
+    "exercise_template_id": "B09A1304",
+    "superset_id": null,
+    "notes": null,
+    "rest_seconds": 120,
+    "sets": [
+     {
+      "index": 0,
+      "type": "normal",
+      "weight_kg": 45,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 8,
+       "end": 10
+      }
+     },
+     {
+      "index": 1,
+      "type": "normal",
+      "weight_kg": 45,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 8,
+       "end": 10
+      }
+     },
+     {
+      "index": 2,
+      "type": "normal",
+      "weight_kg": 45,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 8,
+       "end": 10
+      }
+     }
+    ],
+    "index": 1
+   },
+   {
+    "title": "Chest Fly (Machine)",
+    "exercise_template_id": "78683336",
+    "superset_id": null,
+    "notes": null,
+    "rest_seconds": 90,
+    "sets": [
+     {
+      "index": 0,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 10,
+       "end": 15
+      }
+     },
+     {
+      "index": 1,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 10,
+       "end": 15
+      }
+     },
+     {
+      "index": 2,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 10,
+       "end": 15
+      }
+     }
+    ],
+    "index": 2
+   },
+   {
+    "title": "Lateral Raise (Dumbbell)",
+    "exercise_template_id": "422B08F1",
+    "superset_id": null,
+    "notes": null,
+    "rest_seconds": 60,
+    "sets": [
+     {
+      "index": 0,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 12,
+       "end": 20
+      }
+     },
+     {
+      "index": 1,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 12,
+       "end": 20
+      }
+     },
+     {
+      "index": 2,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 12,
+       "end": 20
+      }
+     },
+     {
+      "index": 3,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 12,
+       "end": 20
+      }
+     }
+    ],
+    "index": 3
+   },
+   {
+    "title": "Triceps Pushdown",
+    "exercise_template_id": "93A552C6",
+    "superset_id": null,
+    "notes": null,
+    "rest_seconds": 75,
+    "sets": [
+     {
+      "index": 0,
+      "type": "normal",
+      "weight_kg": 22.5,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 10,
+       "end": 15
+      }
+     },
+     {
+      "index": 1,
+      "type": "normal",
+      "weight_kg": 22.5,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 10,
+       "end": 15
+      }
+     },
+     {
+      "index": 2,
+      "type": "normal",
+      "weight_kg": 22.5,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 10,
+       "end": 15
+      }
+     }
+    ],
+    "index": 4
+   },
+   {
+    "title": "Overhead Triceps Extension (Cable)",
+    "exercise_template_id": "B5EFBF9C",
+    "superset_id": null,
+    "notes": null,
+    "rest_seconds": 75,
+    "sets": [
+     {
+      "index": 0,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 10,
+       "end": 15
+      }
+     },
+     {
+      "index": 1,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 10,
+       "end": 15
+      }
+     }
+    ],
+    "index": 5
+   }
+  ]
+ },
+ {
+  "id": "c6d61476-1943-424d-8b93-f60185a79d8c",
+  "title": "Pull - Dos, arrière d'épaules, biceps",
+  "updated_at": "2026-12-14T07:56:49.388Z",
+  "exercises": [
+   {
+    "title": "Wide Pull Up",
+    "exercise_template_id": "7C50F118",
+    "superset_id": null,
+    "notes": null,
+    "rest_seconds": 120,
+    "sets": [
+     {
+      "index": 0,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 6,
+       "end": 10
+      }
+     },
+     {
+      "index": 1,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 6,
+       "end": 10
+      }
+     },
+     {
+      "index": 2,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 6,
+       "end": 10
+      }
+     },
+     {
+      "index": 3,
+      "type": "normal",
+      "weight_kg": null,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 6,
+       "end": 10
+      }
+     }
+    ],
+    "index": 0
+   },
+   {
+    "title": "Seated Cable Row - Bar Wide Grip",
+    "exercise_template_id": "C3BCABB3",
+    "superset_id": null,
+    "notes": null,
+    "rest_seconds": 90,
+    "sets": [
+     {
+      "index": 0,
+      "type": "normal",
+      "weight_kg": 45,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 8,
+       "end": 12
+      }
+     },
+     {
+      "index": 1,
+      "type": "normal",
+      "weight_kg": 45,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 8,
+       "end": 12
+      }
+     },
+     {
+      "index": 2,
+      "type": "normal",
+      "weight_kg": 45,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 8,
+       "end": 12
+      }
+     }
+    ],
+    "index": 1
+   },
+   {
+    "title": "Lat Pulldown (Machine)",
+    "exercise_template_id": "473CF5B8",
+    "superset_id": null,
+    "notes": null,
+    "rest_seconds": 90,
+    "sets": [
+     {
+      "index": 0,
+      "type": "normal",
+      "weight_kg": 60,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 10,
+       "end": 12
+      }
+     },
+     {
+      "index": 1,
+      "type": "normal",
+      "weight_kg": 60,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 10,
+       "end": 12
+      }
+     },
+     {
+      "index": 2,
+      "type": "normal",
+      "weight_kg": 60,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 10,
+       "end": 12
+      }
+     }
+    ],
+    "index": 2
+   },
+   {
+    "title": "Rear Delt Reverse Fly (Cable)",
+    "exercise_template_id": "C315DC2A",
+    "superset_id": null,
+    "notes": null,
+    "rest_seconds": 60,
+    "sets": [
+     {
+      "index": 0,
+      "type": "normal",
+      "weight_kg": 10,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 12,
+       "end": 15
+      }
+     },
+     {
+      "index": 1,
+      "type": "normal",
+      "weight_kg": 10,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 12,
+       "end": 15
+      }
+     },
+     {
+      "index": 2,
+      "type": "normal",
+      "weight_kg": 10,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 12,
+       "end": 15
+      }
+     }
+    ],
+    "index": 3
+   },
+   {
+    "title": "Seated Incline Curl (Dumbbell)",
+    "exercise_template_id": "8BAB2735",
+    "superset_id": null,
+    "notes": null,
+    "rest_seconds": 75,
+    "sets": [
+     {
+      "index": 0,
+      "type": "normal",
+      "weight_kg": 15,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 8,
+       "end": 12
+      }
+     },
+     {
+      "index": 1,
+      "type": "normal",
+      "weight_kg": 15,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 8,
+       "end": 12
+      }
+     },
+     {
+      "index": 2,
+      "type": "normal",
+      "weight_kg": 15,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 8,
+       "end": 12
+      }
+     }
+    ],
+    "index": 4
+   },
+   {
+    "title": "Hammer Curl (Dumbbell)",
+    "exercise_template_id": "7E3BC8B6",
+    "superset_id": null,
+    "notes": null,
+    "rest_seconds": 75,
+    "sets": [
+     {
+      "index": 0,
+      "type": "normal",
+      "weight_kg": 15,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 10,
+       "end": 12
+      }
+     },
+     {
+      "index": 1,
+      "type": "normal",
+      "weight_kg": 15,
+      "reps": null,
+      "distance_meters": null,
+      "duration_seconds": null,
+      "rep_range": {
+       "start": 10,
+       "end": 12
+      }
+     }
+    ],
+    "index": 5
+   }
+  ]
+ }
+]

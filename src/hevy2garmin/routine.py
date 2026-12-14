@@ -107,6 +107,13 @@ def _build_step(
         step["endConditionValue"] = float(duration)
     else:
         step["endCondition"] = _END_LAP_BUTTON
+        # Show the planned rep range on the watch ("6-10 reps"); the set ends on the lap button.
+        rep_range = set_data.get("rep_range") or {}
+        lo, hi = rep_range.get("start"), rep_range.get("end")
+        if lo or hi:
+            step["description"] = (
+                f"{lo}-{hi} reps" if lo and hi and lo != hi else f"{hi or lo} reps"
+            )
 
     # Garmin identifies the strength exercise by string enums. When we can't map
     # it, fall back to a named step so the user still sees the exercise.
