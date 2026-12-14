@@ -1,7 +1,10 @@
 # Synchronisation Hevy ⇄ Garmin — gratuite
 
 Base : [hevy2garmin](https://github.com/drkostas/hevy2garmin) (open source, gratuit) + 2 agents ajoutés.
-Tout tourne toutes les 30 minutes sur GitHub Actions (gratuit), sans abonnement en plus de Hevy Pro.
+Tout tourne sur GitHub Actions (gratuit), sans abonnement en plus de Hevy Pro.
+
+- **Lancement manuel** (par défaut) : onglet Actions → *Hevy <-> Garmin agents* → **Run workflow** (aussi depuis l'appli mobile GitHub).
+- **Automatique toutes les 30 min** : Settings → Secrets and variables → Actions → onglet *Variables* → *New repository variable* `AUTO_SYNC` = `true`. Mettre `false` (ou supprimer) pour revenir au manuel.
 
 ## Ce que fait chaque agent
 
