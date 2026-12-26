@@ -1,11 +1,10 @@
 name: Hevy <-> Garmin agents
 
-# Manual by default: Actions tab -> "Hevy <-> Garmin agents" -> Run workflow.
-# Automatic every 30 min: Settings -> Secrets and variables -> Actions -> Variables
-#   -> New variable AUTO_SYNC = true   (set it to false, or delete it, to stop).
+# Manual only: Actions tab -> "Hevy <-> Garmin agents" -> Run workflow.
+# To run automatically every 30 min, add back under "on:":
+#   schedule:
+#     - cron: '*/30 * * * *'
 on:
-  schedule:
-    - cron: '*/30 * * * *'
   workflow_dispatch: {}
 
 concurrency:
@@ -14,7 +13,6 @@ concurrency:
 
 jobs:
   agents:
-    if: github.event_name != 'schedule' || vars.AUTO_SYNC == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
